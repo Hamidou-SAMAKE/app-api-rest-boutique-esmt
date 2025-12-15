@@ -14,10 +14,10 @@ class ApiServices {
       if (response.statusCode == 200) {
         return jsonDecode(response.body); // decoder l'information
       } else {
-        throw ("Erreur de chargement : coe : ${response.statusCode}. Raison: ${response.reasonPhrase}");
+        throw ("Erreur de chargement : code : ${response.statusCode}. Raison: ${response.reasonPhrase}");
       }
-    } catch (e) {
-      rethrow;
+    } catch (e, stackTrace) {
+      print("$e ----- $stackTrace");
       //
     }
   } // asynchrone et retourne un resultat future dymanic

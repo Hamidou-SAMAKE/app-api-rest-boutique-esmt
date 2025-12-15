@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 class PageCompteur extends StatefulWidget {
   const PageCompteur({super.key});
-// class principale 
+  // class principale
   @override
   State<PageCompteur> createState() => _PageCompteurState();
 }
@@ -50,6 +50,10 @@ class _PageCompteurState extends State<PageCompteur> {
                 ),
                 Text(
                   "$_compteur",
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
+                Text(
+                  "Cliquer sur le bouton en bas pour incrémenter",
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],

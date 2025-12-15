@@ -50,6 +50,32 @@ class _EndDrawerPersoState extends State<EndDrawerPerso> {
             },
           ),
           Divider(color: Theme.of(context).colorScheme.tertiary, thickness: 2),
+          ListTile(
+            leading: Icon(Icons.person),
+            tileColor: Theme.of(context).colorScheme.secondary,
+            title: Text("Détails profil"),
+            onTap: () {
+              Navigator.pushNamedAndRemoveUntil(
+                context,
+                "/page-details-profil",
+                (predicate) => false,
+              );
+            },
+          ),
+          Divider(color: Theme.of(context).colorScheme.tertiary, thickness: 2),
+          ListTile(
+            leading: Icon(Icons.home),
+            tileColor: Theme.of(context).colorScheme.secondary,
+            title: Text("Boutique"),
+            onTap: () {
+              Navigator.pushNamedAndRemoveUntil(
+                context,
+                "/page-boutique",
+                (predicate) => false,
+              );
+            },
+          ),
+          Divider(color: Theme.of(context).colorScheme.tertiary, thickness: 2),
         ],
       ),
     );

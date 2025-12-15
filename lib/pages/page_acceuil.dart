@@ -58,8 +58,13 @@ class _PageAcceuilState extends State<PageAcceuil> {
               ? CircularProgressIndicator()
               : ((data.length > 0 /*si données non vide*/ )
                     ? ListView.separated(
-                      itemCount: data.length,
-                      separatorBuilder: (context, index) => const Divider(),
+                        itemCount: data.length,
+                        separatorBuilder: (context, index) {
+                          return Divider(
+                            color: Theme.of(context).colorScheme.tertiary,
+                            thickness: 4,
+                          );
+                        },
                         itemBuilder: (context, index) {
                           return ListTile(
                             leading: CircleAvatar(
